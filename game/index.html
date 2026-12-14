@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Melting Gallery — a spot-the-difference game where the melt breeds new differences</title>
+<meta name="description" content="Every difference you find melts the painting — and the melt breeds a new one. 12 paintings in 4 galleries, par medals, 3 difficulties, endless mode. Plays offline, keyboard and mouse.">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0b1219; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Melting Gallery: spot the differences between two paintings. Every difference you find melts the painting and may breed a new difference. Click a difference on either painting, or move the magnifier with arrow keys and press Enter."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
